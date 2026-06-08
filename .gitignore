@@ -1,0 +1,22 @@
+# Keep your real textbook content OUT of the public repo (copyright)
+curriculum/kapitel-*.md
+!curriculum/kapitel-00-sample.md
+
+# Your private progress / notes (personal data)
+FORTSCHRITT.md
+SCHWAECHEN.md
+notizen/
+
+# Secrets — never commit these
+openclaw.json
+*.env
+.env
+*token*
+*apikey*
+*api_key*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
